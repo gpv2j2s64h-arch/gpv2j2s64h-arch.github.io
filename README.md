@@ -1,1 +1,0 @@
-# gpv2j2s64h-arch.github.io
